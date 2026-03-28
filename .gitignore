@@ -67,3 +67,4 @@ Thumbs.db
 
 coverage/
 TestResults/
+/backend/finbrain-back/API/appsettings.json
